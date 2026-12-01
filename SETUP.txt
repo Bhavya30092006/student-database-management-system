@@ -1,0 +1,24 @@
+STUDENT DATABASE MANAGEMENT SYSTEM - QUICK SETUP
+
+1. Install Node.js LTS and MySQL.
+2. Open this folder in VS Code.
+3. Rename .env.example to .env
+4. Put your MySQL password in .env:
+   DB_PASSWORD=your_mysql_password
+
+5. In MySQL Workbench, run:
+   database/schema.sql
+
+6. In VS Code terminal:
+   npm install
+
+7. Start:
+   npm start
+
+8. Open:
+   http://localhost:5000
+
+IMPORTANT:
+- Do NOT open public/index.html directly.
+- The website must be opened through the Node.js server.
+- Do NOT put your MySQL password in app.js.
